@@ -17,7 +17,7 @@ We strive to maintain up-to-date and accurate data on our website. However, if y
 # Data
 ## Vital Parks Explorer Element by Dataset
 
-| Vital Parks Explorer Element | Open Data Dataset | 
+| Vital Parks Explorer Element | Public Dataset | 
 | --- | --- | 
 | Active Recreation Areas | <ul><li>[Athletic Facilities](https://data.cityofnewyork.us/dataset/Athletic-Facilities/qnem-b8re/about_data) (Up to Date)</li><li>[Skate Parks](https://data.cityofnewyork.us/City-Government/DPR_Skateparks_001/8knb-zsb6/about_data) (Not Maintained)</li></ul>  | <ul><li>Up to Date</li><li>Not Maintained</li></ul> |
 | Community Gardens | <ul><li>[GreenThumb Garden Info](https://data.cityofnewyork.us/dataset/GreenThumb-Garden-Info/p78i-pat6/about_data) (Up to Date)</li> | <ul><li>Up to Date</li></ul> |
@@ -43,9 +43,13 @@ We strive to maintain up-to-date and accurate data on our website. However, if y
 
 ## Non-Parks Data
 
-| Vital Parks Explorer  | Open Data Dataset | 
+| Data Component  | Public Dataset | 
 | --- | --- | 
-| Active Recreation Areas | <ul><li>[Athletic Facilities](https://data.cityofnewyork.us/dataset/Athletic-Facilities/qnem-b8re/about_data) (Up to Date)</li><li>[Skate Parks](https://data.cityofnewyork.us/City-Government/DPR_Skateparks_001/8knb-zsb6/about_data) (Not Maintained)</li></ul>  | <ul><li>Up to Date</li><li>Not Maintained</li></ul> |
+| Walkable Street Data | <ul><li>[LION Single Line Street Base Map](https://www.nyc.gov/site/planning/data-maps/open-data/dwn-lion.page)</li></ul>  | <ul><li>Up to Date</li><li>Not Maintained</li></ul> |
+| MTA Subway/Bus Travel Times |  | <ul><li>Up to Date</li><li>Not Maintained</li></ul> |
+| Census Street-level demographics |  | <ul><li>Up to Date</li><li>Not Maintained</li></ul> |
+| Geospatial Data | <ul><li>[Community Districts](https://data.cityofnewyork.us/City-Government/2020-Community-District-Tabulation-Areas-CDTAs-/xn3r-zk6y/about_data)</li><li>[Police Precincts](https://data.cityofnewyork.us/City-Government/Police-Precincts/y76i-bdw7/about_data)</li></ul> | <ul><li>Up to Date</li><li>Not Maintained</li></ul> |
+
 
 
 
@@ -58,7 +62,7 @@ flowchart LR
     newLines["`Line1
     Line 2
     Line 3`"]
-    markdown[(Database)] --> newLines
+    Hello[(Database)] --> newLines
 ```
 
 ```mermaid
