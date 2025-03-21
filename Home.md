@@ -14,20 +14,6 @@ Please note that some datasets may not perfectly align with the website due to p
 
 # Vital Parks Explorer Element by Data 
 
-The footnote is a bit of information    
-or note about a topic in a reading.    
-The footnote is connected by a     
-reference number[^1] that corresponds     
-with the same numbered footnote.    
-Here, clicking the reference number  
-directs us to the related footnote.  
-The footnote gets its name[^2]     
-because of its placement     
-in the footer of a page.[^3]  
-
-
-[^1]: Reference numbers are written in superscript.          
-
 | Vital Parks Explorer Element | Open Data Dataset | 
 | --- | --- | 
 | Active Recreation Areas | <ul><li>[Athletic Facilities](https://data.cityofnewyork.us/dataset/Athletic-Facilities/qnem-b8re/about_data) (Up to Date)</li><li>[Skate Parks](https://data.cityofnewyork.us/City-Government/DPR_Skateparks_001/8knb-zsb6/about_data) (Not Maintained)</li></ul>  | <ul><li>Up to Date</li><li>Not Maintained</li></ul> |
@@ -39,17 +25,18 @@ in the footer of a page.[^3]
 | Hiking Trails | <ul><li>[Parks Trails](https://data.cityofnewyork.us/Environment/Parks-Trails/vjbm-hsyr/about_data) (Limited Updates)</li></ul> | <ul><li>Limited Updates</li></ul> |
 | Nature Centers | <ul><li>[NYC Parks Structures](https://data.cityofnewyork.us/dataset/NYC-Parks-Structures/n8q6-i44s/about_data) (Up to Date)</li></ul> | <ul><li>Up to Date</li></ul>|
 | New or Renovated Parks | <ul><li>[Capital Project Tracker](https://data.cityofnewyork.us/Recreation/Capital-Project-Tracker/4hcv-tc5r/about_data) (Up to Date) </li></ul> | Up to Date 
-| Park Partner Groups | <ul><li>Partnerships for Parks (Coming Soon)</li><li>Natural Resources Group (Coming Soon)</li><li>[Volunteering Groups](https://www.nycgovparks.org/bigapps/DPR_VolunteeringGroups_001.json) (Coming Soon to Open Data but maintained on Parks Website)</li></ul>| <ul><li>Coming Soon</li><li>Coming Soon</li></ul>|
+| Park Partner Groups | <ul><li>Partnerships for Parks (Coming Soon)</li><li>Natural Resources Group (Coming Soon)</li><li>[Volunteering Groups](https://www.nycgovparks.org/bigapps/DPR_VolunteeringGroups_001.json) (Coming Soon<sup>[1](#myfootnote1)</sup>)</li></ul>| <ul><li>Coming Soon</li><li>Coming Soon</li></ul>|
 | Parks Enforcement Patrol | Coming Soon | <ul><li>Coming Soon</li></ul>|
 | [Parks With High Condition Scores](https://github.com/NYC-Parks/park_score) |Coming Soon  | Coming Soon |
-| Playgrounds | <ul><li>[Children's Play Areas](https://data.cityofnewyork.us/Recreation/Children-s-Play-Areas-CPAs-/j55h-3upk/about_data)</li></ul>  | In Progress |
-| Public Events | <ul><li>[Events Calendar Count - past 365 days](https://www.nycgovparks.org/bigapps/DPR_PastYearEventCounts_001.json) (Coming Soon to Open Data but maintained on Parks Website)</li><li>[Events Calendar Count - upcoming 90 days](https://www.nycgovparks.org/bigapps/DPR_UpcomingEventCounts_001.json) (Coming Soon[^1]. ) </li></ul> | Coming Soon to Open Data, but dataset is maintained |
-| Public Restrooms | <ul><li>[NYC Parks Structures](https://data.cityofnewyork.us/dataset/NYC-Parks-Structures/n8q6-i44s/about_data)</li></ul> | Up to Date |
-| Recreation Centers | <ul><li>[NYC Parks Structures](https://data.cityofnewyork.us/dataset/NYC-Parks-Structures/n8q6-i44s/about_data)</li></ul> | In Progress |
-| Street Trees | <ul><li>Tree Stocking</li></ul> | <ul><li>Coming Soon</li></ul> |
-| Swimming Facilities | <ul><li>[NYC Parks Pools](https://data.cityofnewyork.us/Recreation/NYC-Parks-Pools/y5rm-wagw/about_data)</li><li>[Beaches](https://data.cityofnewyork.us/dataset/Beaches/ijwa-mn2v/about_data)</li></ul> | Up to Date|
-| Tree Canopy Cover | <ul><li>Tree Canopy: Census Tract Level</li><li>Tree Canopy: Community Board Level</li><li>Tree Canopy: Community Board Level</li></ul> | <ul><li>Coming Soon</li><li>Coming Soon</li><li>Coming Soon</li></ul>|
-| Volunteer Events | <ul><li>[Volunteer Events - past 365 days](https://www.nycgovparks.org/bigapps/DPR_Volunteer_Events_past_365_days_001.json)</li><li>[Volunteer Events - upcoming 90 days](https://www.nycgovparks.org/bigapps/DPR_Volunteer_Events_upcoming_90_days_001.json) </li></ul> | Coming Soon to Open Data, but dataset is maintained |
-| Waterfronts | <ul><li>[Waterfront Public Access Areas (WPAAs)](https://data.cityofnewyork.us/Recreation/Waterfront-Public-Access-Areas-WPAAs-/388s-pnvc/about_data)</li></ul> | Up to Date|
+| Playgrounds | <ul><li>[Children's Play Areas](https://data.cityofnewyork.us/Recreation/Children-s-Play-Areas-CPAs-/j55h-3upk/about_data) (In Progress)</li></ul>  | In Progress |
+| Public Events | <ul><li>[Events Calendar Count - past 365 days](https://www.nycgovparks.org/bigapps/DPR_PastYearEventCounts_001.json) (Coming Soon<sup>[1](#myfootnote1)</sup>)</li><li>[Events Calendar Count - upcoming 90 days](https://www.nycgovparks.org/bigapps/DPR_UpcomingEventCounts_001.json) (Coming Soon<sup>[1](#myfootnote1)</sup>) </li></ul> | Coming Soon to Open Data, but dataset is maintained |
+| Public Restrooms | <ul><li>[NYC Parks Structures](https://data.cityofnewyork.us/dataset/NYC-Parks-Structures/n8q6-i44s/about_data) (Up to Date)</li></ul> | Up to Date |
+| Recreation Centers | <ul><li>[NYC Parks Structures](https://data.cityofnewyork.us/dataset/NYC-Parks-Structures/n8q6-i44s/about_data) (Up to Date)</li></ul> | In Progress |
+| Street Trees | Coming Soon | <ul><li>Coming Soon</li></ul> |
+| Swimming Facilities | <ul><li>[NYC Parks Pools](https://data.cityofnewyork.us/Recreation/NYC-Parks-Pools/y5rm-wagw/about_data) (Up to Date)</li><li>[Beaches](https://data.cityofnewyork.us/dataset/Beaches/ijwa-mn2v/about_data) (Up to Date)</li></ul> | Up to Date|
+| Tree Canopy Cover | Coming Soon | <ul><li>Coming Soon</li><li>Coming Soon</li><li>Coming Soon</li></ul>|
+| Volunteer Events | <ul><li>[Volunteer Events - past 365 days](https://www.nycgovparks.org/bigapps/DPR_Volunteer_Events_past_365_days_001.json) (Coming Soon<sup>[1](#myfootnote1)</sup>)</li><li>[Volunteer Events - upcoming 90 days](https://www.nycgovparks.org/bigapps/DPR_Volunteer_Events_upcoming_90_days_001.json) (Coming Soon<sup>[1](#myfootnote1)</sup>) </li></ul> | Coming Soon to Open Data, but dataset is maintained |
+| Waterfronts | <ul><li>[Waterfront Public Access Areas (WPAAs)](https://data.cityofnewyork.us/Recreation/Waterfront-Public-Access-Areas-WPAAs-/388s-pnvc/about_data) (Up to Date)</li></ul> | Up to Date |
 
-[^1]: My reference. Coming Soon to Open Data but maintained on Parks Website
+ 
+<sup><a name="myfootnote1">1</a></sup>: _Coming Soon to Open Data but maintained on Parks Website_
