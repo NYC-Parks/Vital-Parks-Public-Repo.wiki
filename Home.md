@@ -1,7 +1,9 @@
 Welcome to the Vital-Parks-Public-Repo wiki!
 
 # General Info
-Please note that some datasets may not perfectly align with the website due to processing delays as we continue to enhance our Open Data pipelines. Datasets without links are in the process of being added to Open Data.  We strive to maintain up-to-date and accurate data on our website. However, if you notice any discrepancies, please [email us](https://a860-openrecords.nyc.gov/) so we can address them. 
+Please note that some datasets may not perfectly align with the website due to processing delays as we continue to enhance our Open Data pipelines. Datasets without links are in the process of being added to Open Data.  
+
+We strive to maintain up-to-date and accurate data on our website. However, if you notice any discrepancies, please [email us](https://a860-openrecords.nyc.gov/) so we can address them. 
 
 > [!NOTE]
 >**Up to Date** datasets are current and regularly maintained <br>
@@ -12,7 +14,8 @@ Please note that some datasets may not perfectly align with the website due to p
 
 
 
-# Vital Parks Explorer Element by Data 
+# Data
+## Vital Parks Explorer Element by Dataset
 
 | Vital Parks Explorer Element | Open Data Dataset | 
 | --- | --- | 
@@ -38,5 +41,29 @@ Please note that some datasets may not perfectly align with the website due to p
 | Volunteer Events | <ul><li>[Volunteer Events - past 365 days](https://www.nycgovparks.org/bigapps/DPR_Volunteer_Events_past_365_days_001.json) (Coming Soon<sup>[1](#myfootnote1)</sup>)</li><li>[Volunteer Events - upcoming 90 days](https://www.nycgovparks.org/bigapps/DPR_Volunteer_Events_upcoming_90_days_001.json) (Coming Soon<sup>[1](#myfootnote1)</sup>) </li></ul> | Coming Soon to Open Data, but dataset is maintained |
 | Waterfronts | <ul><li>[Waterfront Public Access Areas (WPAAs)](https://data.cityofnewyork.us/Recreation/Waterfront-Public-Access-Areas-WPAAs-/388s-pnvc/about_data) (Up to Date)</li></ul> | Up to Date |
 
- 
+## Non-Parks Data
+
+| Vital Parks Explorer  | Open Data Dataset | 
+| --- | --- | 
+| Active Recreation Areas | <ul><li>[Athletic Facilities](https://data.cityofnewyork.us/dataset/Athletic-Facilities/qnem-b8re/about_data) (Up to Date)</li><li>[Skate Parks](https://data.cityofnewyork.us/City-Government/DPR_Skateparks_001/8knb-zsb6/about_data) (Not Maintained)</li></ul>  | <ul><li>Up to Date</li><li>Not Maintained</li></ul> |
+
+
+
+# Process Overview
+
+```mermaid
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
+flowchart LR
+    markdown["`This **is** _Markdown_`"]
+    newLines["`Line1
+    Line 2
+    Line 3`"]
+    markdown[(Database)] --> newLines
+```
+
+```mermaid
+flowchart TD
+    Start[(Database)] --> Stop
+```
+
 <sup><a name="myfootnote1">1</a></sup>: _Coming Soon to Open Data but maintained on Parks Website_
