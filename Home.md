@@ -8,38 +8,39 @@ We strive to maintain up-to-date and accurate data on our website. However, if y
 > [!NOTE]
 >**Up to Date** datasets are current and regularly maintained <br>
 **In Progress** datasets are undergoing active updates or improvements but are not yet fully up to date. <br>
-**Limited Updates** are datasets that are updated infrequently or only under specific conditions. While we strive to maintain data quality, updates depend on available resources and operational priorities. <br>
+**Limited Updates** are datasets that are updated infrequently or only under specific conditions. Updates depend on available resources and operational priorities, so datasets may not be fully up to date. <br>
 **Coming Soon** are datasets that are actively being worked upon to upload to Open Data.<br>
-**Not Maintained** datasets are outdated with no active updates, thought we hope to update them if resources allow.
+
+<!--- **Not Maintained** datasets are outdated with no active updates, though we hope to update them if resources allow. -->
 
 
 
 # Data
 ## Vital Parks Explorer Element by Dataset
 
-| Vital Parks Explorer Element | Public Dataset | 
-| --- | --- | 
-| Active Recreation Areas | <ul><li>[Athletic Facilities](https://data.cityofnewyork.us/dataset/Athletic-Facilities/qnem-b8re/about_data) (Up to Date)</li><li>[Skate Parks](https://data.cityofnewyork.us/City-Government/DPR_Skateparks_001/8knb-zsb6/about_data) (Not Maintained)</li></ul>  | <ul><li>Up to Date</li><li>Not Maintained</li></ul> |
-| Community Gardens | <ul><li>[GreenThumb Garden Info](https://data.cityofnewyork.us/dataset/GreenThumb-Garden-Info/p78i-pat6/about_data) (Up to Date)</li> | <ul><li>Up to Date</li></ul> |
-| Cooling Features | <ul><li>[NYC Parks Drinking Fountains](https://data.cityofnewyork.us/Recreation/NYC-Parks-Drinking-Fountains/qnv7-p7a2/about_data) (In Progress) </li><li>[NYC Parks Spray Showers](https://data.cityofnewyork.us/Recreation/NYC-Parks-Spray-Showers/ckaz-6gaa/about_data) (In Progress)</li></ul> | <ul><li>In Progress</li><li>In Progress</li></ul> |
-| Dog Runs | <ul><li>[Dog Runs](https://data.cityofnewyork.us/Recreation/Dog-Runs/hxx3-bwgv/about_data) (Not Maintained)</li></ul> |<ul><li>Not Maintained</li></ul> |
-| Forever Wild Natural Areas | <ul><li>[NYC Parks Forever Wild](https://data.cityofnewyork.us/Environment/NYC-Parks-Forever-Wild/48va-85tp/about_data) (Limited Updates)</li></ul>  | <ul><li>Limited Updates</li></ul> |
-| Greenways | Coming Soon | <ul><li>Coming Soon</li></ul> |
-| Hiking Trails | <ul><li>[Parks Trails](https://data.cityofnewyork.us/Environment/Parks-Trails/vjbm-hsyr/about_data) (Limited Updates)</li></ul> | <ul><li>Limited Updates</li></ul> |
-| Nature Centers | <ul><li>[NYC Parks Structures](https://data.cityofnewyork.us/dataset/NYC-Parks-Structures/n8q6-i44s/about_data) (Up to Date)</li></ul> | <ul><li>Up to Date</li></ul>|
-| New or Renovated Parks | <ul><li>[Capital Project Tracker](https://data.cityofnewyork.us/Recreation/Capital-Project-Tracker/4hcv-tc5r/about_data) (Up to Date) </li></ul> | Up to Date 
-| Park Partner Groups | <ul><li>Partnerships for Parks (Coming Soon)</li><li>Natural Resources Group (Coming Soon)</li><li>[Volunteering Groups](https://www.nycgovparks.org/bigapps/DPR_VolunteeringGroups_001.json) (Coming Soon<sup>[1](#myfootnote1)</sup>)</li></ul>| <ul><li>Coming Soon</li><li>Coming Soon</li></ul>|
-| Parks Enforcement Patrol | Coming Soon | <ul><li>Coming Soon</li></ul>|
-| [Parks With High Condition Scores](https://github.com/NYC-Parks/park_score) |Coming Soon  | Coming Soon |
-| Playgrounds | <ul><li>[Children's Play Areas](https://data.cityofnewyork.us/Recreation/Children-s-Play-Areas-CPAs-/j55h-3upk/about_data) (In Progress)</li></ul>  | In Progress |
-| Public Events | <ul><li>[Events Calendar Count - past 365 days](https://www.nycgovparks.org/bigapps/DPR_PastYearEventCounts_001.json) (Coming Soon<sup>[1](#myfootnote1)</sup>)</li><li>[Events Calendar Count - upcoming 90 days](https://www.nycgovparks.org/bigapps/DPR_UpcomingEventCounts_001.json) (Coming Soon<sup>[1](#myfootnote1)</sup>) </li></ul> | Coming Soon to Open Data, but dataset is maintained |
-| Public Restrooms | <ul><li>[NYC Parks Structures](https://data.cityofnewyork.us/dataset/NYC-Parks-Structures/n8q6-i44s/about_data) (Up to Date)</li></ul> | Up to Date |
-| Recreation Centers | <ul><li>[NYC Parks Structures](https://data.cityofnewyork.us/dataset/NYC-Parks-Structures/n8q6-i44s/about_data) (Up to Date)</li></ul> | In Progress |
-| Street Trees | Coming Soon | <ul><li>Coming Soon</li></ul> |
-| Swimming Facilities | <ul><li>[NYC Parks Pools](https://data.cityofnewyork.us/Recreation/NYC-Parks-Pools/y5rm-wagw/about_data) (Up to Date)</li><li>[Beaches](https://data.cityofnewyork.us/dataset/Beaches/ijwa-mn2v/about_data) (Up to Date)</li></ul> | Up to Date|
-| Tree Canopy Cover | Coming Soon | <ul><li>Coming Soon</li><li>Coming Soon</li><li>Coming Soon</li></ul>|
-| Volunteer Events | <ul><li>[Volunteer Events - past 365 days](https://www.nycgovparks.org/bigapps/DPR_Volunteer_Events_past_365_days_001.json) (Coming Soon<sup>[1](#myfootnote1)</sup>)</li><li>[Volunteer Events - upcoming 90 days](https://www.nycgovparks.org/bigapps/DPR_Volunteer_Events_upcoming_90_days_001.json) (Coming Soon<sup>[1](#myfootnote1)</sup>) </li></ul> | Coming Soon to Open Data, but dataset is maintained |
-| Waterfronts | <ul><li>[Waterfront Public Access Areas (WPAAs)](https://data.cityofnewyork.us/Recreation/Waterfront-Public-Access-Areas-WPAAs-/388s-pnvc/about_data) (Up to Date)</li></ul> | Up to Date |
+| Vital Parks Explorer Element | Dataset Type | Public Dataset | 
+| --- | --- | --- | 
+| Active Recreation Areas | Raw Data | <ul><li>[Athletic Facilities](https://data.cityofnewyork.us/dataset/Athletic-Facilities/qnem-b8re/about_data) (Up to Date)</li><li>[Skate Parks](https://data.cityofnewyork.us/City-Government/DPR_Skateparks_001/8knb-zsb6/about_data) (Limited  Updates)</li></ul>  | <ul><li>Up to Date</li><li>Limited Updates</li></ul> |
+| Community Gardens | Raw Data | <ul><li>[GreenThumb Garden Info](https://data.cityofnewyork.us/dataset/GreenThumb-Garden-Info/p78i-pat6/about_data) (Up to Date)</li> | <ul><li>Up to Date</li></ul> |
+| Cooling Features | Raw Data | <ul><li>[NYC Parks Drinking Fountains](https://data.cityofnewyork.us/Recreation/NYC-Parks-Drinking-Fountains/qnv7-p7a2/about_data) (In Progress) </li><li>[NYC Parks Spray Showers](https://data.cityofnewyork.us/Recreation/NYC-Parks-Spray-Showers/ckaz-6gaa/about_data) (In Progress)</li></ul> | <ul><li>In Progress</li><li>In Progress</li></ul> |
+| Dog Runs | Raw Data | <ul><li>[Dog Runs](https://data.cityofnewyork.us/Recreation/Dog-Runs/hxx3-bwgv/about_data) (Limited Updates)</li></ul> |<ul><li>Limited Updates</li></ul> |
+| Forever Wild Natural Areas | Raw Data | <ul><li>[NYC Parks Forever Wild](https://data.cityofnewyork.us/Environment/NYC-Parks-Forever-Wild/48va-85tp/about_data) (Up to Date)</li></ul>  | <ul><li>Limited Updates</li></ul> |
+| Greenways | Raw Data | Coming Soon | <ul><li>Coming Soon</li></ul> |
+| Hiking Trails | Raw Data | <ul><li>[Parks Trails](https://data.cityofnewyork.us/Environment/Parks-Trails/vjbm-hsyr/about_data) (Up to Date)</li></ul> | <ul><li>Limited Updates</li></ul> |
+| Nature Centers | Raw Data | <ul><li>[NYC Parks Structures](https://data.cityofnewyork.us/dataset/NYC-Parks-Structures/n8q6-i44s/about_data) (Up to Date)</li></ul> | <ul><li>Up to Date</li></ul>|
+| New or Renovated Parks | Raw Data | <ul><li>[Capital Project Tracker](https://data.cityofnewyork.us/Recreation/Capital-Project-Tracker/4hcv-tc5r/about_data) (Up to Date) </li></ul> | Up to Date 
+| Park Partner Groups | Raw Data | <ul><li>Partnerships for Parks (Coming Soon)</li><li>Natural Resources Group (Coming Soon)</li><li>[Volunteering Groups](https://www.nycgovparks.org/bigapps/DPR_VolunteeringGroups_001.json) (Coming Soon<sup>[1](#myfootnote1)</sup>)</li></ul>| <ul><li>Coming Soon</li><li>Coming Soon</li></ul>|
+| Parks Enforcement Patrol | Raw Data | Coming Soon | <ul><li>Coming Soon</li></ul>|
+| [Parks With High Condition Scores](https://github.com/NYC-Parks/park_score) | Aggregated Metrics |Coming Soon  | Coming Soon |
+| Playgrounds | Raw Data | <ul><li>[Children's Play Areas](https://data.cityofnewyork.us/Recreation/Children-s-Play-Areas-CPAs-/j55h-3upk/about_data) (In Progress)</li></ul>  | In Progress |
+| Public Events | Raw Data | <ul><li>[Events Calendar Count - past 365 days](https://www.nycgovparks.org/bigapps/DPR_PastYearEventCounts_001.json) (Coming Soon<sup>[1](#myfootnote1)</sup>)</li><li>[Events Calendar Count - upcoming 90 days](https://www.nycgovparks.org/bigapps/DPR_UpcomingEventCounts_001.json) (Coming Soon<sup>[1](#myfootnote1)</sup>) </li></ul> | Coming Soon to Open Data, but dataset is maintained |
+| Public Restrooms | Raw Data | <ul><li>[NYC Parks Structures](https://data.cityofnewyork.us/dataset/NYC-Parks-Structures/n8q6-i44s/about_data) (Up to Date)</li></ul> | Up to Date |
+| Recreation Centers | Raw Data | <ul><li>[NYC Parks Structures](https://data.cityofnewyork.us/dataset/NYC-Parks-Structures/n8q6-i44s/about_data) (Up to Date)</li></ul> | In Progress |
+| Street Trees | Aggregated Metrics | Not applicable | <ul><li>Coming Soon</li></ul> |
+| Swimming Facilities | Raw Data | <ul><li>[NYC Parks Pools](https://data.cityofnewyork.us/Recreation/NYC-Parks-Pools/y5rm-wagw/about_data) (Up to Date)</li><li>[Beaches](https://data.cityofnewyork.us/dataset/Beaches/ijwa-mn2v/about_data) (Up to Date)</li></ul> | Up to Date|
+| Tree Canopy Cover | Aggregated Metrics | Not applicable | <ul><li>Coming Soon</li><li>Coming Soon</li><li>Coming Soon</li></ul>|
+| Volunteer Events | Raw Data | <ul><li>[Volunteer Events - past 365 days](https://www.nycgovparks.org/bigapps/DPR_Volunteer_Events_past_365_days_001.json) (Coming Soon<sup>[1](#myfootnote1)</sup>)</li><li>[Volunteer Events - upcoming 90 days](https://www.nycgovparks.org/bigapps/DPR_Volunteer_Events_upcoming_90_days_001.json) (Coming Soon<sup>[1](#myfootnote1)</sup>) </li></ul> | Coming Soon to Open Data, but dataset is maintained |
+| Waterfronts | Raw Data | <ul><li>[Waterfront Public Access Areas (WPAAs)](https://data.cityofnewyork.us/Recreation/Waterfront-Public-Access-Areas-WPAAs-/388s-pnvc/about_data) (Up to Date)</li></ul> | Up to Date |
 
 ## Non-Parks Data
 
@@ -48,26 +49,37 @@ We strive to maintain up-to-date and accurate data on our website. However, if y
 | Walkable Street Data | <ul><li>[LION Single Line Street Base Map](https://www.nyc.gov/site/planning/data-maps/open-data/dwn-lion.page)</li></ul>  | <ul><li>Up to Date</li><li>Not Maintained</li></ul> |
 | MTA Subway/Bus Travel Times |  | <ul><li>Up to Date</li><li>Not Maintained</li></ul> |
 | Census Street-level demographics |  | <ul><li>Up to Date</li><li>Not Maintained</li></ul> |
-| Geospatial Data | <ul><li>[Community Districts](https://data.cityofnewyork.us/City-Government/2020-Community-District-Tabulation-Areas-CDTAs-/xn3r-zk6y/about_data)</li><li>[Police Precincts](https://data.cityofnewyork.us/City-Government/Police-Precincts/y76i-bdw7/about_data)</li></ul> | <ul><li>Up to Date</li><li>Not Maintained</li></ul> |
+| Geospatial Data | <ul><li>[City Council District](https://www.nyc.gov/site/planning/data-maps/open-data/districts-download-metadata.page)</li><li>[Community Districts](https://data.cityofnewyork.us/City-Government/2020-Community-District-Tabulation-Areas-CDTAs-/xn3r-zk6y/about_data)</li><li>[Disadvantaged Communities](https://data.ny.gov/Energy-Environment/Final-Disadvantaged-Communities-DAC-2023/2e6c-s6fp/about_data)</li><li>[Police Precincts](https://data.cityofnewyork.us/City-Government/Police-Precincts/y76i-bdw7/about_data)</li></ul> | <ul><li>Up to Date</li><li>Not Maintained</li></ul> |
 
 
 
 
 # Process Overview
 
+Coming Soon!
+
+<!---
 ```mermaid
 %%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart LR
-    markdown["`This **is** _Markdown_`"]
-    newLines["`Line1
-    Line 2
-    Line 3`"]
-    Hello[(Database)] --> newLines
-```
+    liondatabase["`Walkable Streets`"]
+    dac["`Disadvantaged Communities`"]
+    gvp["`Gun Violence Prevention Precinct`"]
+    census["`Census data`"]
+    networkx["`Create NetworkX graph`"]
+    
+    vpprimarytable["`Vital Parks Tabular Form`"]
+    liondatabase[(LION Single Line Street Base Map)] -/-> networkx
+    liondatabase[(LION Single Line Street Base Map)] -/-> vpprimarytable
+    census[(Census Population Data)] -/-> vpprimarytable
 
-```mermaid
-flowchart TD
-    Start[(Database)] --> Stop
-```
+``` 
+-->
+
+
+<!---```mermaid -->
+<!---flowchart TD -->
+<!---    Start[(Database)] -/-/-> Stop -->
+<!---``` -->
 
 <sup><a name="myfootnote1">1</a></sup>: _Coming Soon to Open Data but maintained on Parks Website_
