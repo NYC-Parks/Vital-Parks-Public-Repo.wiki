@@ -40,7 +40,7 @@ We strive to maintain up-to-date and accurate data on our website. However, if y
 | Swimming Facilities | Raw Data | <ul><li>[NYC Parks Pools](https://data.cityofnewyork.us/Recreation/NYC-Parks-Pools/y5rm-wagw/about_data) (Up to Date)</li><li>[Beaches](https://data.cityofnewyork.us/dataset/Beaches/ijwa-mn2v/about_data) (Up to Date)</li></ul> | Up to Date|
 | Tree Canopy Cover | Aggregated Metrics | Not applicable | <ul><li>Coming Soon</li><li>Coming Soon</li><li>Coming Soon</li></ul>|
 | Volunteer Events | Raw Data | <ul><li>[Volunteer Events - past 365 days](https://www.nycgovparks.org/bigapps/DPR_Volunteer_Events_past_365_days_001.json) (Coming Soon<sup>[1](#myfootnote1)</sup>)</li><li>[Volunteer Events - upcoming 90 days](https://www.nycgovparks.org/bigapps/DPR_Volunteer_Events_upcoming_90_days_001.json) (Coming Soon<sup>[1](#myfootnote1)</sup>) </li></ul> | Coming Soon to Open Data, but dataset is maintained |
-| Waterfronts | Raw Data | <ul><li>[Waterfront Public Access Areas (WPAAs)](https://data.cityofnewyork.us/Recreation/Waterfront-Public-Access-Areas-WPAAs-/388s-pnvc/about_data) (Up to Date)</li></ul> | Up to Date |
+| Waterfronts | Raw Data | Coming Soon | Up to Date |
 
 ## Non-Parks Data
 
@@ -48,7 +48,7 @@ We strive to maintain up-to-date and accurate data on our website. However, if y
 | --- | --- | 
 | Walkable Street Data | <ul><li>[LION Single Line Street Base Map](https://www.nyc.gov/site/planning/data-maps/open-data/dwn-lion.page)</li></ul>  | <ul><li>Up to Date</li><li>Not Maintained</li></ul> |
 | MTA Subway/Bus Travel Times |  | <ul><li>Up to Date</li><li>Not Maintained</li></ul> |
-| Census Street-level demographics |  | <ul><li>Up to Date</li><li>Not Maintained</li></ul> |
+| Census Population Statistics | [Total Population](https://data.census.gov/table/DECENNIALPL2020.P1) | <ul><li>Up to Date</li><li>Not Maintained</li></ul> |
 | Geospatial Data | <ul><li>[City Council District](https://www.nyc.gov/site/planning/data-maps/open-data/districts-download-metadata.page)</li><li>[Community Districts](https://data.cityofnewyork.us/City-Government/2020-Community-District-Tabulation-Areas-CDTAs-/xn3r-zk6y/about_data)</li><li>[Disadvantaged Communities](https://data.ny.gov/Energy-Environment/Final-Disadvantaged-Communities-DAC-2023/2e6c-s6fp/about_data)</li><li>[Police Precincts](https://data.cityofnewyork.us/City-Government/Police-Precincts/y76i-bdw7/about_data)</li></ul> | <ul><li>Up to Date</li><li>Not Maintained</li></ul> |
 
 
