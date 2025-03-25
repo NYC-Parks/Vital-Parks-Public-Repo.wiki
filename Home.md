@@ -63,7 +63,7 @@ flowchart LR
     liondata@{ shape: cylinder, label: "LION Single Line Street Base Map" }
     MTA@{ shape: cylinder, label: "MTA Travel Times" }
     parkelements@{ shape: cylinder, label: "Park Elements" }
-    geodata@{ shape: cylinder, label: "Geospatial Data: Disadvantaged Communities, Gun Violence Prevention Precinct, Community Districts, City Council Districts" }
+    geodata@{ shape: cylinder, label: "Geospatial Data: Disadvantaged Communities, Gun Violence Prevention Precinct, Community Districts" }
     census@{ shape: cylinder, label: "Census Population Data" }
     networkx["`Subway/Bus/Walking NetworkX graph`"]
     calculatenearest@{ shape: rounded, label: "Calculate time from park element to nearest street network node" }
