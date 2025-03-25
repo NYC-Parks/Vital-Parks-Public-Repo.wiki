@@ -70,6 +70,7 @@ flowchart LR
     assigntostreet@{ shape: rounded, label: "Assign population to each street" }
     cleanparkelements@{ shape: rounded, label: "Assign locations to every park element" }
     vpprimarytable@{ shape: lean-r, label: "Vital Parks Tabular Form" }
+    vpexplorer@{ shape: display, label: "Vital Parks Explorer Visualization" }
 
     parkelements --> cleanparkelements
     cleanparkelements --> calculatenearest
@@ -81,6 +82,7 @@ flowchart LR
     census --> assigntostreet
     calculatenearest --> vpprimarytable
     assigntostreet --> vpprimarytable
+    vpprimarytable --> vpexplorer
 
 ``` 
 
