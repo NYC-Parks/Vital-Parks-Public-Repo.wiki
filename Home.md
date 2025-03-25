@@ -6,7 +6,7 @@ Please note that some datasets may not perfectly align with the website due to p
 We strive to maintain up-to-date and accurate data on our website. However, if you notice any discrepancies, please [email us](https://a860-openrecords.nyc.gov/) so we can address them. 
 
 > [!NOTE]
->**Up to Date** datasets are current and regularly maintained <br>
+>**Up to Date** datasets are current and regularly maintained. <br>
 **In Progress** datasets are undergoing active updates or improvements but are not yet fully up to date. <br>
 **Limited Updates** are datasets that are updated infrequently or only under specific conditions. Updates depend on available resources and operational priorities, so datasets may not be fully up to date. <br>
 **Coming Soon** are datasets that are actively being worked upon to upload to Open Data.<br>
@@ -47,7 +47,7 @@ We strive to maintain up-to-date and accurate data on our website. However, if y
 | Data Component  | Public Dataset | 
 | --- | --- | 
 | Walkable Street Data | <ul><li>[LION Single Line Street Base Map](https://www.nyc.gov/site/planning/data-maps/open-data/dwn-lion.page)</li></ul>  | <ul><li>Up to Date</li><li>Not Maintained</li></ul> |
-| MTA Subway/Bus Travel Times | <ul><li>[MTA General Transit Feed Specifications](https://data.ny.gov/Transportation/MTA-General-Transit-Feed-Specification-GTFS-Static/fgm6-ccue/about_data)</li></ul> | <ul><li>Up to Date</li><li>Not Maintained</li></ul> |
+| MTA Subway/Bus Travel Times | <ul><li>[MTA Developer Resources](https://www.mta.info/developers)</li><li>[MTA General Transit Feed Specifications](https://data.ny.gov/Transportation/MTA-General-Transit-Feed-Specification-GTFS-Static/fgm6-ccue/about_data)</li></ul> | <ul><li>Up to Date</li><li>Not Maintained</li></ul> |
 | Census Population Statistics | <ul><li>[Total Population](https://data.census.gov/table/DECENNIALPL2020.P1)</li></ul> | <ul><li>Up to Date</li><li>Not Maintained</li></ul> |
 | Geospatial Data | <ul><li>[City Council District](https://www.nyc.gov/site/planning/data-maps/open-data/districts-download-metadata.page)</li><li>[Community Districts](https://data.cityofnewyork.us/City-Government/2020-Community-District-Tabulation-Areas-CDTAs-/xn3r-zk6y/about_data)</li><li>[Disadvantaged Communities](https://data.ny.gov/Energy-Environment/Final-Disadvantaged-Communities-DAC-2023/2e6c-s6fp/about_data)</li><li>[Police Precincts](https://data.cityofnewyork.us/City-Government/Police-Precincts/y76i-bdw7/about_data)</li></ul> | <ul><li>Up to Date</li><li>Not Maintained</li></ul> |
 
@@ -58,23 +58,23 @@ We strive to maintain up-to-date and accurate data on our website. However, if y
 
 Coming Soon!
 
-<!---
+
 ```mermaid
 %%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart LR
     liondatabase["`Walkable Streets`"]
-    dac["`Disadvantaged Communities`"]
-    gvp["`Gun Violence Prevention Precinct`"]
+    geographicaldata["`Geospatial Data: Disadvantaged Communities, Gun Violence Prevention Precinct, Community Districts
+`"]
     census["`Census data`"]
     networkx["`Create NetworkX graph`"]
-    
-    vpprimarytable["`Vital Parks Tabular Form`"]
-    liondatabase[(LION Single Line Street Base Map)] -/-> networkx
-    liondatabase[(LION Single Line Street Base Map)] -/-> vpprimarytable
-    census[(Census Population Data)] -/-> vpprimarytable
+    vpprimarytable@{ shape: lean-r, label: "Vital Parks Tabular Form" }
+
+    liondatabase[(LION Single Line Street Base Map)] --> networkx
+    geographicaldata[(Geospatial Data: Disadvantaged Communities, Gun Violence Prevention Precinct, Community Districts, City Council Districts)] --> vpprimarytable
+    census[(Census Population Data)] --> vpprimarytable
 
 ``` 
--->
+
 
 
 <!---```mermaid -->
