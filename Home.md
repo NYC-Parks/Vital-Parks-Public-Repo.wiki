@@ -3,7 +3,7 @@ Welcome to the Vital-Parks-Public-Repo wiki!
 # General Info
 Please note that some datasets may not perfectly align with the website due to processing delays as we continue to enhance our Open Data pipelines.
 
-We strive to maintain up-to-date and accurate data on our website. However, if you notice any discrepancies, please [email us](https://a860-openrecords.nyc.gov/) so we can address them. 
+We strive to maintain up-to-date and accurate data on our website. However, if you notice any discrepancies, please [contact us](https://a860-openrecords.nyc.gov/) so we can address them. 
 
 > [!NOTE]
 >**Up to Date** datasets are current and regularly maintained. <br>
