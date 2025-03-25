@@ -1,7 +1,7 @@
 Welcome to the Vital-Parks-Public-Repo wiki!
 
 # General Info
-Please note that some datasets may not perfectly align with the website due to processing delays as we continue to enhance our Open Data pipelines. Datasets without links are in the process of being added to Open Data.  
+Please note that some datasets may not perfectly align with the website due to processing delays as we continue to enhance our Open Data pipelines.
 
 We strive to maintain up-to-date and accurate data on our website. However, if you notice any discrepancies, please [email us](https://a860-openrecords.nyc.gov/) so we can address them. 
 
@@ -56,30 +56,46 @@ We strive to maintain up-to-date and accurate data on our website. However, if y
 
 # Process Overview
 
-Coming Soon!
-
 
 ```mermaid
 %%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart LR
-    liondatabase["`Walkable Streets`"]
-    geographicaldata["`Geospatial Data: Disadvantaged Communities, Gun Violence Prevention Precinct, Community Districts
-`"]
-    census["`Census data`"]
-    networkx["`Create NetworkX graph`"]
+    liondata@{ shape: cylinder, label: "LION Single Line Street Base Map" }
+    MTA@{ shape: cylinder, label: "MTA Travel Times" }
+    parkelements@{ shape: cylinder, label: "Park Elements" }
+    geodata@{ shape: cylinder, label: "Geospatial Data: Disadvantaged Communities, Gun Violence Prevention Precinct, Community Districts, City Council Districts" }
+    census@{ shape: cylinder, label: "Census Population Data" }
+    networkx["`Subway/Bus/Walking NetworkX graph`"]
+    calculatenearest@{ shape: rounded, label: "Calculate time from park element to nearest street network node" }
+    assigntostreet@{ shape: rounded, label: "Assign population to each street" }
     vpprimarytable@{ shape: lean-r, label: "Vital Parks Tabular Form" }
 
-    liondatabase[(LION Single Line Street Base Map)] --> networkx
-    geographicaldata[(Geospatial Data: Disadvantaged Communities, Gun Violence Prevention Precinct, Community Districts, City Council Districts)] --> vpprimarytable
-    census[(Census Population Data)] --> vpprimarytable
+    parkelements --> calculatenearest
+    MTA --> networkx
+    networkx --> calculatenearest 
+    liondata --> networkx
+    liondata --> assigntostreet
+    geodata -->  assigntostreet
+    census --> assigntostreet
+    calculatenearest --> vpprimarytable
+    assigntostreet --> vpprimarytable
 
 ``` 
 
+## Vital Parks Tabular Form
+
+_This is a sample and does not represent accurate data._
+
+| seg_ID    | population | census_tract | (other geopatial data) | swimming_facility$travel_mode:WALK | swimming_facility$travel_mode:MTA | (other park features) |
+| ---      | ---       | --- | --- | --- | --- | --- | 
+| 0111206L | 50         | 61021000 | ... | 97 | 40 | ... |  
+| 0111206R | 54         | 61021000 | ... | 97 | 41 | ... |  
+| 0020981L     |  0 |  47008400      | ... | 10 | 10 | ... |
+| 0020981R    |  0 |  47008400       | ... | 10 | 10 | ... |
+| 0020848L     |  63 |  47008200      | ... | 300 | 74 | ... |
+| 0020848R    |  0 |  47008200       | ... | 300 | 73 | ... |
 
 
-<!---```mermaid -->
-<!---flowchart TD -->
-<!---    Start[(Database)] -/-/-> Stop -->
-<!---``` -->
+---
 
-<sup><a name="myfootnote1">1</a></sup>: _Coming Soon to Open Data but maintained on Parks Website_
+<sup><a name="myfootnote1">1</a></sup>: Coming Soon to Open Data but maintained on Parks Website
