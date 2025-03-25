@@ -66,8 +66,8 @@ flowchart LR
     geodata@{ shape: cylinder, label: "Geospatial Data: Disadvantaged Communities, Gun Violence Prevention Precinct, Community Districts" }
     census@{ shape: cylinder, label: "Census Population Data" }
     networkx["`Subway/Bus/Walking NetworkX graph`"]
-    calculatenearest@{ shape: rounded, label: "Calculate time from park element to nearest street network node" }
-    assigntostreet@{ shape: rounded, label: "Assign population to each street" }
+    calculatenearest@{ shape: rounded, label: "Calculate travel time from every network street node to nearest park amenity for every element" }
+    assigntostreet@{ shape: rounded, label: "Assign population and relevant geographical region to each street" }
     cleanparkelements@{ shape: rounded, label: "Assign locations to every park element" }
     vpprimarytable@{ shape: lean-r, label: "Vital Parks Tabular Form" }
     vpexplorer@{ shape: display, label: "Vital Parks Explorer Visualization" }
