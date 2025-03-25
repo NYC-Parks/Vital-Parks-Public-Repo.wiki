@@ -49,10 +49,11 @@ We strive to maintain up-to-date and accurate data on our website. However, if y
 | Walkable Street Data | <ul><li>[LION Single Line Street Base Map](https://www.nyc.gov/site/planning/data-maps/open-data/dwn-lion.page)</li></ul>  | <ul><li>Up to Date</li><li>Not Maintained</li></ul> |
 | MTA Subway/Bus Travel Times | <ul><li>[MTA Developer Resources](https://www.mta.info/developers)</li><li>[MTA General Transit Feed Specifications](https://data.ny.gov/Transportation/MTA-General-Transit-Feed-Specification-GTFS-Static/fgm6-ccue/about_data)</li></ul> | <ul><li>Up to Date</li><li>Not Maintained</li></ul> |
 | Census Population Statistics | <ul><li>[Total Population](https://data.census.gov/table/DECENNIALPL2020.P1)</li></ul> | <ul><li>Up to Date</li><li>Not Maintained</li></ul> |
-| Geospatial Data | <ul><li>[City Council District](https://www.nyc.gov/site/planning/data-maps/open-data/districts-download-metadata.page)</li><li>[Community Districts](https://data.cityofnewyork.us/City-Government/2020-Community-District-Tabulation-Areas-CDTAs-/xn3r-zk6y/about_data)</li><li>[Disadvantaged Communities](https://data.ny.gov/Energy-Environment/Final-Disadvantaged-Communities-DAC-2023/2e6c-s6fp/about_data)</li><li>[Police Precincts](https://data.cityofnewyork.us/City-Government/Police-Precincts/y76i-bdw7/about_data)</li></ul> | <ul><li>Up to Date</li><li>Not Maintained</li></ul> |
+| Geographical Regions | <ul><li>[Community Districts](https://data.cityofnewyork.us/City-Government/2020-Community-District-Tabulation-Areas-CDTAs-/xn3r-zk6y/about_data)</li><li>[Disadvantaged Communities](https://data.ny.gov/Energy-Environment/Final-Disadvantaged-Communities-DAC-2023/2e6c-s6fp/about_data)</li><li>[Police Precincts](https://data.cityofnewyork.us/City-Government/Police-Precincts/y76i-bdw7/about_data)</li></ul> | <ul><li>Up to Date</li><li>Not Maintained</li></ul> |
 
-
-
+<!---
+<li>[City Council District](https://www.nyc.gov/site/planning/data-maps/open-data/districts-download-metadata.page)</li>
+-->
 
 # Process Overview
 
@@ -63,7 +64,7 @@ flowchart LR
     liondata@{ shape: cylinder, label: "LION Single Line Street Base Map" }
     MTA@{ shape: cylinder, label: "MTA Travel Times" }
     parkelements@{ shape: cylinder, label: "Park Elements" }
-    geodata@{ shape: cylinder, label: "Geospatial Data: Disadvantaged Communities, Gun Violence Prevention Precinct, Community Districts" }
+    geodata@{ shape: cylinder, label: "Geographical Regions: Community Districts, Disadvantaged Communities, Gun Violence Prevention Precinct" }
     census@{ shape: cylinder, label: "Census Population Data" }
     networkx["`Subway/Bus/Walking NetworkX graph`"]
     calculatenearest@{ shape: rounded, label: "Calculate travel time from every network street node to nearest park amenity for every element" }
