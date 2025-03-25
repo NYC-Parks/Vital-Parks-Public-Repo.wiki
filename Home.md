@@ -68,9 +68,11 @@ flowchart LR
     networkx["`Subway/Bus/Walking NetworkX graph`"]
     calculatenearest@{ shape: rounded, label: "Calculate time from park element to nearest street network node" }
     assigntostreet@{ shape: rounded, label: "Assign population to each street" }
+    cleanparkelements@{ shape: rounded, label: "Assign locations to every park element" }
     vpprimarytable@{ shape: lean-r, label: "Vital Parks Tabular Form" }
 
-    parkelements --> calculatenearest
+    parkelements --> cleanparkelements
+    cleanparkelements --> calculatenearest
     MTA --> networkx
     networkx --> calculatenearest 
     liondata --> networkx
@@ -86,7 +88,7 @@ flowchart LR
 
 _This is a sample and does not represent accurate data._
 
-| seg_ID    | population | census_tract | (other geopatial data) | swimming_facility$travel_mode:WALK | swimming_facility$travel_mode:MTA | (other park features) |
+| seg_ID    | population | census_tract | (other geopatial data) | swimming_facility$travel_mode:WALK (min) | swimming_facility$travel_mode:MTA (min) | (other park features) |
 | ---      | ---       | --- | --- | --- | --- | --- | 
 | 0111206L | 50         | 61021000 | ... | 97 | 40 | ... |  
 | 0111206R | 54         | 61021000 | ... | 97 | 41 | ... |  
