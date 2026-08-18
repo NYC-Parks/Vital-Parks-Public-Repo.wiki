@@ -32,7 +32,7 @@ If you notice significant discrepancies or missing data, or if you have suggesti
 | Park Partner Groups | Raw Data | <ul><li>[Volunteering Groups](https://www.nycgovparks.org/bigapps/DPR_VolunteeringGroups_001.json) (Coming Soon<sup>[1](#myfootnote1)</sup>)</li></ul>| <ul><li>Coming Soon</li><li>Coming Soon</li></ul>|
 | Parks Enforcement Patrol | Raw Data | Coming Soon | <ul><li>Coming Soon</li></ul>|
 | [Parks With High Condition Scores](https://github.com/NYC-Parks/park_score) | Aggregated Metrics |Coming Soon  | Coming Soon |
-| Playgrounds | Raw Data | <ul><li>[Children's Play Areas](https://data.cityofnewyork.us/Recreation/Children-s-Play-Areas-CPAs-/j55h-3upk/about_data) (In Progress)</li></ul>  | In Progress |
+| Playgrounds | Raw Data | <ul><li>[Playgrounds with Dedicated Children's Areas (DCAs)](https://data.cityofnewyork.us/Recreation/Playgrounds-with-Dedicated-Children-s-Areas-DCAs-/j55h-3upk/about_data) (In Progress)</li></ul>  | In Progress |
 | Public Events | Raw Data | <ul><li>[Events Calendar Count - past 365 days](https://www.nycgovparks.org/bigapps/DPR_PastYearEventCounts_001.json) (Coming Soon<sup>[1](#myfootnote1)</sup>)</li><li>[Events Calendar Count - upcoming 90 days](https://www.nycgovparks.org/bigapps/DPR_UpcomingEventCounts_001.json) (Coming Soon<sup>[1](#myfootnote1)</sup>) </li></ul> | Coming Soon to Open Data, but dataset is maintained |
 | Public Restrooms | Raw Data | <ul><li>[NYC Parks Structures](https://data.cityofnewyork.us/dataset/NYC-Parks-Structures/n8q6-i44s/about_data) (Up to Date)</li></ul> | Up to Date |
 | Recreation Centers | Raw Data | <ul><li>[NYC Parks Structures](https://data.cityofnewyork.us/dataset/NYC-Parks-Structures/n8q6-i44s/about_data) (Up to Date)</li></ul> | In Progress |
