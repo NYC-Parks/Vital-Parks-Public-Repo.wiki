@@ -29,7 +29,7 @@ If you notice significant discrepancies or missing data, or if you have suggesti
 | Hiking Trails | Raw Data | <ul><li>[Parks Trails](https://data.cityofnewyork.us/Environment/Parks-Trails/vjbm-hsyr/about_data) (Up to Date)</li></ul> | <ul><li>Limited Updates</li></ul> |
 | Nature Centers | Raw Data | <ul><li>[NYC Parks Structures](https://data.cityofnewyork.us/dataset/NYC-Parks-Structures/n8q6-i44s/about_data) (Up to Date)</li></ul> | <ul><li>Up to Date</li></ul>|
 | New or Renovated Parks | Raw Data | <ul><li>[Capital Project Tracker](https://data.cityofnewyork.us/Recreation/Capital-Project-Tracker/4hcv-tc5r/about_data) (Up to Date) </li></ul> | Up to Date 
-| Park Partner Groups | Raw Data | <ul><li>Partnerships for Parks (Coming Soon)</li><li>Natural Resources Group (Coming Soon)</li><li>[Volunteering Groups](https://www.nycgovparks.org/bigapps/DPR_VolunteeringGroups_001.json) (Coming Soon<sup>[1](#myfootnote1)</sup>)</li></ul>| <ul><li>Coming Soon</li><li>Coming Soon</li></ul>|
+| Park Partner Groups | Raw Data | <ul><li>[Volunteering Groups](https://www.nycgovparks.org/bigapps/DPR_VolunteeringGroups_001.json) (Coming Soon<sup>[1](#myfootnote1)</sup>)</li></ul>| <ul><li>Coming Soon</li><li>Coming Soon</li></ul>|
 | Parks Enforcement Patrol | Raw Data | Coming Soon | <ul><li>Coming Soon</li></ul>|
 | [Parks With High Condition Scores](https://github.com/NYC-Parks/park_score) | Aggregated Metrics |Coming Soon  | Coming Soon |
 | Playgrounds | Raw Data | <ul><li>[Children's Play Areas](https://data.cityofnewyork.us/Recreation/Children-s-Play-Areas-CPAs-/j55h-3upk/about_data) (In Progress)</li></ul>  | In Progress |
